@@ -1,0 +1,6 @@
+{
+  "name": "Smart Notice Decoder",
+  "description": "Decode formal academic notices into clear categories, dates, amounts, required documents, and action checklists with voice reading, tasks, calendar, and study tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
